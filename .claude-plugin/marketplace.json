@@ -1,0 +1,14 @@
+{
+  "name": "atomic-bots",
+  "description": "Marketplace de bots da GUIZH — Atomic e familia (WhatsApp / Baileys).",
+  "owner": {
+    "name": "Guizh Rei"
+  },
+  "plugins": [
+    {
+      "name": "atomic-bot",
+      "source": "./plugins/atomic-bot",
+      "description": "Instala, configura e gerencia o bot Atomic de WhatsApp (Baileys + pm2), com painel web."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "atomic-bot",
+  "version": "1.0.0",
+  "description": "Instala, configura e gerencia o bot Atomic de WhatsApp (Baileys + pm2), com painel web GUIZH.",
+  "author": {
+    "name": "Guizh Rei"
+  }
+}
